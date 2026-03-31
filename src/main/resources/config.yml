@@ -1,0 +1,96 @@
+# ================================
+# ItemShowcase 物品展示插件配置文件
+# 适用于 Purpur 1.21.1
+# ================================
+
+# 通用设置
+general:
+  # 语言设置
+  language: "zh_CN"
+  # 是否启用调试模式
+  debug: false
+
+# 冷却设置(秒)
+cooldown:
+  # 展示手持物品冷却
+  hand: 10
+  # 展示装备冷却
+  equipment: 15
+  # 展示背包冷却
+  inventory: 30
+  # 展示末影箱冷却
+  enderchest: 30
+
+# 展示设置
+display:
+  # 展示范围(格数)，-1为全服
+  range: -1
+  # 展示消息是否在ActionBar显示提示
+  actionbar-notify: true
+  # 聊天中是否显示悬浮信息
+  hover-detail: true
+  # 是否显示附魔信息
+  show-enchantments: true
+  # 是否显示耐久信息
+  show-durability: true
+  # 是否显示Lore
+  show-lore: true
+  # 是否显示物品数量
+  show-amount: true
+
+# 展示样式
+styles:
+  default:
+    prefix: "&7[&f物品展示&7]"
+    border: "&7"
+    item-color: "&f"
+  golden:
+    prefix: "&6[&e✦ 物品展示 ✦&6]"
+    border: "&6"
+    item-color: "&e"
+  diamond:
+    prefix: "&b[&3◆ 物品展示 ◆&b]"
+    border: "&3"
+    item-color: "&b"
+  rainbow:
+    prefix: "&c[&6✿&e 物&a品&b展&d示 &6✿&c]"
+    border: "&d"
+    item-color: "&f"
+
+# 黑名单设置
+blacklist:
+  # 是否启用黑名单
+  enabled: true
+  # 禁止展示的物品类型
+  materials:
+    - "BARRIER"
+    - "COMMAND_BLOCK"
+    - "CHAIN_COMMAND_BLOCK"
+    - "REPEATING_COMMAND_BLOCK"
+    - "STRUCTURE_BLOCK"
+    - "JIGSAW"
+    - "DEBUG_STICK"
+  # 禁止展示包含特定Lore的物品
+  lore-contains:
+    - "&c禁止展示"
+    - "&c不可交易"
+
+# 消息配置
+messages:
+  prefix: "&8[&b物品展示&8] "
+  no-permission: "&c你没有权限执行此操作！"
+  no-item: "&c你手上没有物品！"
+  cooldown: "&c请等待 &e{time} &c秒后再次展示！"
+  blacklisted: "&c该物品不允许展示！"
+  showcase-hand: "&a{player} &7向大家展示了 {item}"
+  showcase-equipment: "&a{player} &7向大家展示了装备"
+  showcase-inventory: "&a{player} &7向大家展示了背包"
+  showcase-enderchest: "&a{player} &7向大家展示了末影箱"
+  reload-success: "&a配置文件重载成功！"
+  help-header: "&b&l========= &3物品展示帮助 &b&l========="
+  help-footer: "&b&l=================================="
+  actionbar-showcase: "&a物品展示成功！"
+  style-changed: "&a展示样式已切换为: &e{style}"
+  style-no-permission: "&c你没有权限使用该样式！"
+  empty-enderchest: "&c你的末影箱是空的！"
+  empty-equipment: "&c你没有穿戴任何装备！"

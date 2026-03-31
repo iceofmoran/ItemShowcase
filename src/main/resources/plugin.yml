@@ -1,0 +1,74 @@
+name: ItemShowcase
+version: '${project.version}'
+main: com.itemshowcase.ItemShowcase
+api-version: '1.21'
+prefix: ItemShowcase
+description: 物品展示插件 - 在聊天中展示手持物品
+authors:
+  - ItemShowcase
+softdepend:
+  - LuckPerms
+
+commands:
+  showcase:
+    description: 物品展示主命令
+    aliases: [show, is, 展示]
+    usage: /<command> [子命令]
+
+permissions:
+  itemshowcase.*:
+    description: 所有物品展示权限
+    default: op
+    children:
+      itemshowcase.use: true
+      itemshowcase.show: true
+      itemshowcase.show.hand: true
+      itemshowcase.show.inventory: true
+      itemshowcase.show.enderchest: true
+      itemshowcase.show.equipment: true
+      itemshowcase.admin: true
+      itemshowcase.admin.reload: true
+      itemshowcase.admin.cooldown.bypass: true
+      itemshowcase.style.default: true
+      itemshowcase.style.golden: true
+      itemshowcase.style.diamond: true
+      itemshowcase.style.rainbow: true
+  itemshowcase.use:
+    description: 基础使用权限
+    default: true
+  itemshowcase.show:
+    description: 展示物品权限
+    default: true
+  itemshowcase.show.hand:
+    description: 展示手持物品
+    default: true
+  itemshowcase.show.inventory:
+    description: 展示背包
+    default: op
+  itemshowcase.show.enderchest:
+    description: 展示末影箱
+    default: op
+  itemshowcase.show.equipment:
+    description: 展示装备
+    default: true
+  itemshowcase.admin:
+    description: 管理员权限
+    default: op
+  itemshowcase.admin.reload:
+    description: 重载配置
+    default: op
+  itemshowcase.admin.cooldown.bypass:
+    description: 绕过冷却时间
+    default: op
+  itemshowcase.style.default:
+    description: 默认展示样式
+    default: true
+  itemshowcase.style.golden:
+    description: 金色展示样式
+    default: op
+  itemshowcase.style.diamond:
+    description: 钻石展示样式
+    default: op
+  itemshowcase.style.rainbow:
+    description: 彩虹展示样式
+    default: op
