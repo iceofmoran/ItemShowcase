@@ -95,4 +95,4 @@
 /sc reload
 
 # 查看帮助
-/sc help
+/sc help# ItemShowcase
